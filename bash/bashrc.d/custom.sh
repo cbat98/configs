@@ -45,6 +45,7 @@ gl() {
 
 alias gs='git status'
 alias ll='ls -alF --color=auto'
+alias f='fuck'
 
 OMP_CONFIG="${HOME}/repos/configs/oh-my-posh/rainbow.omp.json"
 if command -v oh-my-posh &>/dev/null && [[ -f "$OMP_CONFIG" ]]; then
